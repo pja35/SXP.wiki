@@ -110,6 +110,6 @@ public String[] getPreferencesValues(
 
 To build a module's Javadoc HTML to the module's build/docs/ folder to see what it looks like, execute this:
 ```
-gradlew javadoc
+./gradlew javadoc
 
 ```
