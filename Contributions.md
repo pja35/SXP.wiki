@@ -36,7 +36,9 @@ For creating an issue please refer to the GitHub [issue guide]( https://guides.g
 7. Push your master branch to GitHub and make sure the continuous integration passed the tests successfully.
 8. If the tests failed on travis, read the log on travis.org, do some corrections and re-push the master.
    
-   
+## Logging
+
+Every exceptions that are caught must be logging thanks to the `controller.tools.LoggerUtilities.logStackTrace(Exception e)` static function. The function does return the stacktrace within a string that you can rethrow if needed.
    
    
 
