@@ -38,7 +38,7 @@ For creating an issue please refer to the GitHub [issue guide]( https://guides.g
    
 ## Logging
 
-Every exceptions that are caught must be logging thanks to the `controller.tools.LoggerUtilities.logStackTrace(Exception e)` static function. The function does return the stacktrace within a string that you can rethrow if needed.
+Every exceptions that are caught must be logged thanks to the `controller.tools.LoggerUtilities.logStackTrace(Exception e)` static function. The function does return the stacktrace within a string that you can rethrow if needed.
    
    
 
