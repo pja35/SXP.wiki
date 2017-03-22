@@ -42,10 +42,17 @@
     cd src/main/js/SXP-linux-x64  
     ./SXP
 
-Alternative way
+### Alternative way
+
+First:
 
     cd src/main/js/
     google-chrome --disable-web-security --user-data-dir html/index.html
+
+Then:
+
+Open a new tab and browse the `https://localhost:8081` web page. A warning should be displayed indicating that the connection is not secure. Click on `Advanced parameters` and `Continue to localhost`. Chrome is now trusting the SXP self-signed certificate. You can close the tab and continue to browse SXP files.
+
 
 ## Launch Backend
 
