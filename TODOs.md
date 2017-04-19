@@ -12,7 +12,7 @@ Bugs should be tracked as issues. This is for functionalities.
 
 * Check systematic use of UserManagerInterface instead of EntityManager, and so on.
 
-* Validation of data : done by model and gui. Should be done by model and shown by GUI ? Or at least in the same way. 
+* Validation of data : done by model and gui. Should be done by model and shown by GUI ? Or at least in the same way. Make sure it does not conflict with crypto, eg if the field is encrypted it may seem invalid.
 
 * Dealing with advertisement pile. Example: one peer advertizes; other searches; finds; both disconnect; the other connects; and cannot find it. Solutions: backend keeps in running in background? regular republishing of advertisements? buffer advertisements? Dealing with advertisement pile in general: limit to its size? Add written: _refresh()_ method for managers; to republish advertisements for instance. 
 
