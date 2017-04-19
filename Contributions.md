@@ -18,6 +18,8 @@ By now, every time you push a new commit on your fork master branch, the tests a
 ## Create an Issue
 
 For creating an issue please refer to the GitHub [issue guide]( https://guides.github.com/features/issues/).
+We use them to track bugs. If you correct a bug, test it, see below, comment, and close the issue.
+Feature requests are in the TODO page.
 
 ## Work workflow
 
