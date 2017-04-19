@@ -30,6 +30,7 @@ Feature requests are in the [[TODOs]] page.
    * Use the org.apache.log4j.Logger for logging debug, info, errors messages. Be sure you use the right class for the Logger declaration : `private final static Logger log = LogManager.getLogger(CurrentTestClass.class);`. *CurrentTestClass* should be the test class you are writing.
    * Always use random generated inputs. You can use the *src/test/java/util/TestInputGenerator.java* class for generating random inputs. Feel free to add methods in this class if you need more generators but do log every data created.
    * Do tests the annotations (see *src/test/java/model/entity/ItemTest.java* for example).
+   * See [[Tests]] page.
 4. **All public API added has to be properly commented**. See [javadoc guideline](javadoc-guidelines)
 5. Before merging your development branch with the master branch, you have to launch `./gradlew test` and be sure that:
     * All tests passed successfully (you can see the test results in *build/reports/tests/index.html*).
