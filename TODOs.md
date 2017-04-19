@@ -24,7 +24,7 @@ Bugs should be tracked as issues. This is for functionalities.
 
 # Long 
 
-* Improved logging/exception handling. See files src/main/java/ressources log4j2 and jettylogin, as well as controller/tools/loggerutilities. At the moment jetty has its own way to log independent of the rest. Many exceptions are just qualified as RunTime. The logs are unprioritized, hard to understand. Exceptions need to be: declared; made informative; centralized. Logging needs be clarified: have different priority levels; where does the message come from; does it need fixing? Some of it needs to be displayed to the user, and more even in a developer mode. 
+* Improved logging/exception handling. See files src/main/java/ressources log4j2 and jettylogin, as well as controller/tools/loggerutilities. At the moment jetty has its own way to log independent of the rest. Many exceptions are just qualified as RunTime. The logs are unprioritized, hard to understand. Exceptions need to be: declared; made informative; centralized. Logging needs be clarified: have different priority levels; where does the message come from: what session caused it; by doing what; does it need fixing? Some of it needs to be displayed to the user, and more even in a developer mode. 
 
 * Resilience.
 
