@@ -36,7 +36,7 @@ Bugs should be tracked as issues. This is for functionalities.
 
 # Student Projects
 
-## Upgrade to Angular2 / Typescript (F)
+## Upgrade to Angular2 / Typescript
 
 ## Network
 
