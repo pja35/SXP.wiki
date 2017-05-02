@@ -2,7 +2,7 @@ Bugs should be tracked as issues. This is for functionalities.
 
 # Current
 
-* Test and cross-read CryptManagerDecorator. (AR)
+* Finalize tests and cross-read CryptManagerDecorator. (AR)
 
 * Random key generator. (AR)
 
