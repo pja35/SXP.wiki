@@ -2,21 +2,25 @@ Bugs should be tracked as issues. This is for functionalities.
 
 # Current
 
-* Move crypto stuff from Controller to CryptManagerDecorator. Check signature of retrieved data systematically. (AR)
+* Test and cross-read CryptManagerDecorator. (AR)
 
-* Protocols: this contains a two-party contract signing protocol; generalize to multi-party; make a mini-controller for signing; plug it to have it run using **network** multi-server single-machine. Via Sigma protocols and via Blockchain.
-
-# Normal
+* Random key generator. (AR)
 
 * Check systematic use of Decorator Pattern and Façade. (AR)
 
 * Check systematic use of UserManagerInterface instead of EntityManager, and so on. (AR)
 
+* Messaging across network. Search for a user across network. See attempt in branch NetworkUpdate. (AR)
+
+* Protocols: this contains a two-party contract signing protocol; generalize to multi-party; make a mini-controller for signing; plug it to have it run using **network** multi-server single-machine. Via Sigma protocols and via Blockchain.
+
+# Normal
+
 * Validation of data : done by model and gui. Should be done by model and shown by GUI ? Or at least in the same way. Make sure it does not conflict with crypto, eg if the field is encrypted it may seem invalid.
 
 * Dealing with advertisement pile. Example: one peer advertizes; other searches; finds; both disconnect; the other connects; and cannot find it. Solutions: backend keeps in running in background? regular republishing of advertisements? buffer advertisements? Dealing with advertisement pile in general: limit to its size? Add written: _refresh()_ method for managers; to republish advertisements for instance. 
 
-* Messaging across network. Search for a user across network. See attempt in branch NetworkUpdate. (AR)
+
 
 * How to test the DB across different sessions? See Tests/Notes on persistence. 
 
