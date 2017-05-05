@@ -5,10 +5,12 @@ With SXP users can publish what they have to offer, and find what meets their de
 
 ## api
 
-* `Contract` allows to create, edit, and sign contracts.
-* `Establisher` and `EstablisherListener` have no implementation yet.
+* `EstablisherContract` allows to create, edit, and sign contracts. It uses a ContractEntity to store data in db.
+* `Establisher` allows the signing of a contract
+* `EstablisherListener` is triggered when a contract status is changed (used to inform user when signature cancelled or finalized)
 
 ## implementation
 
-* `contract.ElGamalContract` El Gamal based contracts.
-* `sigma` implements sigma protocols. The main parts of the sigma protocol are located in `sigma.Sender` and `sigma.Receiver`.
+* `sigma` implements sigma basis. The main parts of the sigma protocol are located in `sigma.Sender`, `sigma.Receiver` and `Trent`. It uses entities stored in `model.entity.sigma`.
+* `SigmaEstablisher` implements sigma protocols. TODO : change from synchrone to asynchrones messages (in SigmaEstablisher and sigma/Trent) and store necessary recuperation data in ContractEntity
+
