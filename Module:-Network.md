@@ -59,3 +59,16 @@ The `network.impl.advertisement.ItemAdvertisement` is annotated by the `network.
 ### Item searching
 
 When a user is looking for an item, the `controller.Search.ChunkedOutput<String> chunckedSearchByTitle2()` method is activated that calls the distant search `controller.managers.NetworkItemManagerDecorator.findAllByAttribute()` method. Thanks to the decorator mechanism instantiated by  `model.factory.ManagerFactory` the local search is also activated by calling the `model.syncManager.AbstractSyncManager.findAllByAttribute()` method.
+
+
+### Starting two peers on the same Application (network testing)
+
+Upon starting, the `Application` starts a `Peer` and store it as a singleton. However, you can still start another peer manually (to tests messages on the network). Here is the code to do so : 
+
+	Peer peer2 = PeerFactory.createDefaultAndStartPeerForTest(9801, rdvPeerIds);
+
+You can change the port `9801` if needed. The `rdvPeerIds` is a list of addresses on which to connect (so that the peers recognize each other). If you are doing a local test, just put "tcp://localhost:9800" which is the address and the default port for the Application.
+
+Afterwards, if you want to use a Service from this peer, you can use directly the `getService` method on the new peer.
+
+	ServiceClass service = (ServiceClass) peer2.getService(ServiceClass.NAME);
