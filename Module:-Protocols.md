@@ -11,7 +11,7 @@ With SXP users can publish what they have to offer, and find what meets their de
 
 ## implementation
 
-* `sigma` implements sigma basis. The main parts of the sigma protocol are located in `sigma.Sender`, `sigma.Receiver` and `Trent`. It uses entities stored in `model.entity.sigma`.
-* `SigmaEstablisher` implements sigma protocols. 
-TODO : change from synchrone to asynchrones messages (in SigmaEstablisher and sigma/Trent) and store necessary recuperation data in ContractEntity
+* `sigma` implements sigma basis. The main parts of the sigma protocol are located in `sigma.Sender`, `sigma.Receiver`, `Trent` and the subpackage `steps` which contains the different part of the sigma protocol. All those classes use entities stored in `model.entity.sigma`.
+* `SigmaEstablisher` implements sigma protocols.
+
 
