@@ -74,7 +74,7 @@ Afterwards, if you want to use a Service from this peer, you can use directly th
 	ServiceClass service = (ServiceClass) peer2.getService(ServiceClass.NAME);
 
 
-### Message and advertisement sending
+### Message and advertisement sending
 
 You can find examples for everything in this section in `network.impl.EstablisherServiceTest`
 
