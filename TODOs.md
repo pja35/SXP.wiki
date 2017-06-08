@@ -14,6 +14,12 @@ Bugs should be tracked as issues. This is for functionalities.
 
 * Protocols: this contains a two-party contract signing protocol; generalize to multi-party; make a mini-controller for signing; plug it to have it run using **network** multi-server single-machine. Via Sigma protocols and via Blockchain.
 
+* Protocol.SigmaEstablisher : change the choice of TTP (cf protocols page)
+
+* Contracts and GUI : if a contract has been modified by other users, show former contract as well as the one proposed by other signers. You may have to change contractEntity.
+
+* Contracts : create an authentication system (signature ?) when modifying contractEntity in DB (using cryptoDecorator ?)
+
 # Normal
 
 * Validation of data : done by model and gui. Should be done by model and shown by GUI ? Or at least in the same way. Make sure it does not conflict with crypto, eg if the field is encrypted it may seem invalid.
