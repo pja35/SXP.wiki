@@ -72,3 +72,11 @@ You can change the port `9801` if needed. The `rdvPeerIds` is a list of addresse
 Afterwards, if you want to use a Service from this peer, you can use directly the `getService` method on the new peer.
 
 	ServiceClass service = (ServiceClass) peer2.getService(ServiceClass.NAME);
+
+### Message and advertisement sending
+
+You can find examples for everything in this section in `network.impl.EstablisherServiceTest`
+
+Sometimes, you may need to send data in a synchronous way and have the other peer Uri, then just use Messages. On the other hand, if you want to send data in an asynchronous way you should use Advertisement. 
+
+However, if you want to do something synchronous but you don't have the receiver peer Uri, you can use advertisements and put a listener upon receiving (`DiscoveryListener`). This system also gives the possibility to have a synchronous exchange of data when both users are connected and asynchronous if one of them is disconnected.
