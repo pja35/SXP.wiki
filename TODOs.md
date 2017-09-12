@@ -6,8 +6,6 @@ Bugs should be tracked as issues. This is for functionalities.
 
 * Check systematic use of Decorator Pattern and Façade. (AR)
 
-* Check systematic use of UserManagerInterface instead of EntityManager, and so on. (AR)
-
 * Protocols: this contains a two-party contract signing protocol; generalize to multi-party; make a mini-controller for signing; plug it to have it run using **network** multi-server single-machine. Via Sigma protocols and via Blockchain.
 
 * Protocol.SigmaEstablisher : change the choice of TTP (cf protocols page)
