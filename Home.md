@@ -1,4 +1,4 @@
-This is the SXP **implementation wiki**, to try, understand, and contribute to SXP.  
+This is the **SXP code wiki**, to try, understand, and contribute to SXP.  
 The SXP protocol wiki is here: https://pja35.github.io/SXP/wiki/.
 
 * Try SXP:
