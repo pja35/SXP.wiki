@@ -22,8 +22,8 @@ Sign-in.
 
 Launch two clients.
 Launch two Backends on two different ports. 
-Make sure that they know each other, or a common RendezVous server.
-All this is in 
+Make sure that they know each other, or at least a common RendezVous server.
+All this is in the Application.java file
 
     jxtaPort=...                         //put this backend's port
     rdvPeerIds={tcp://....,tcp://...}    //known peers to start with
@@ -33,6 +33,7 @@ Create items.
 Search for each others items.
 Edit them.   
 Search for each others items.
+Remark: it is OK if only the second backend to be launched, knows the one that is already launched.
 
 ## Multi-machine usage (XXXXXXXXXXXXXXX)
 
