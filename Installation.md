@@ -37,6 +37,8 @@
     cd ~/git/SXP  
     gradle build
 
+(some tests may fail, not a catastrophy, gradle run will still work)
+
 ## Launch GUI
 
     cd src/main/js/SXP-linux-x64  
