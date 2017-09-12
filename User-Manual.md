@@ -21,13 +21,13 @@ Sign-in.
 ## Multi-server single-machine usage
 
 Launch two clients.
-Launch one Backend.
-Edit Application.java
+Launch two Backends on two different ports. 
+Make sure that they know each other, or a common RendezVous server.
+All this is in 
 
-    Application.getInstance().runForTests(...);
+    jxtaPort=...                         //put this backend's port
+    rdvPeerIds={tcp://....,tcp://...}    //known peers to start with
 
-to change the port.
-Launch another Backend.
 Sign each client to a different backend.
 Create items.  
 Search for each others items.
