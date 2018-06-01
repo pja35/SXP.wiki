@@ -28,7 +28,7 @@
 ## Install GUI
 
     cd src/main/js/
-    electron-packager . SXP --platform=linux --arch=x64 --version=1.2.3
+    electron-packager . SXP --platform=linux --arch=x64 --electron-version=1.2.3
 
 (if electron-packager is not available see alternative way of running the GUI below)
 
