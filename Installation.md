@@ -60,6 +60,17 @@ Open a new tab and browse the `https://localhost:8081` web page. A warning shoul
 
     gradle run
 
+## Install SXP on Aix-Marseille Université machines 2018-2019
+
+In case ``gradle build`` raises around one hundred exceptions, most of them of type
+    Exception Description: An exception was thrown while searching for persistence archives with ClassLoader: jdk.internal.loader.ClassLoaders$AppClassLoader
+    Internal Exception: java.lang.NullPointerException``java.lang.NullPointerException``
+jdk which is version 10 must be downgraded to version 8. Since we do not have sudo rights, we install version 8 in our home directory and tell the system to use it. Here is the procedure to fix it:
+
+1. download to your home directory ``/amuhome/mylogin/myfolderforjava/`` the following file: http://download.oracle.com/otn-pub/java/jdk/8u181-b13/96a7b8442fe848ef90c96a2fad6ed6d1/jdk-8u181-linux-x64.tar.gz
+1. extract it: ``tar xvfz jdk-8u181-linux-x64.tar.gz``
+1. tell the system to use it: ``export JAVA_HOME="/amuhome/mylogin/myfolderforjava/jdk1.8.0_181"``
+1. ``gradle build`` should now work with usual errors (good style is to implement tests first ;-))
 
 # Install for MacOS
 
